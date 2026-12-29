@@ -1,0 +1,33 @@
+{
+  "heading": "This Week at BYU",
+  "subtitle": "Stay updated with our weekly Bible class topics, quizzes and special announcements.",
+  "title": "Weekly Bible Class",
+  "description": "Join us this Friday for an engaging Bible study session. Grow in knowledge, ask questions and deepen your faith together as a family.",
+  "start": "20:30",
+  "place": "Zoom (online)",
+  "zoom": "https://us06web.zoom.us/j/85421151544?pwd=TjNYd080NitrRWhwOWdwUTN1c2kyQT09",
+  "topic": "",
+  "topicDate": "",
+  "expect": [
+    "Bible Study",
+    "Worship",
+    "Prayer",
+    "Fellowship",
+    "Bible Quiz"
+  ],
+  "quizTitle": "Bible Quiz",
+  "quizText": "Test your knowledge! Our interactive Bible quiz sessions are a fun way to learn and grow. Stay tuned for this week's quiz topic.",
+  "quizLinkText": "Quiz details",
+  "quizLink": "https://www.instagram.com/bethel_youth_united/",
+  "guestTitle": "Special Guest",
+  "guestText": "We sometimes invite guest speakers to share testimonies and teachings. Follow our Instagram for announcements about upcoming guests.",
+  "guestLinkText": "See past guests",
+  "guestLink": "https://www.youtube.com/@BethelYouthUnited",
+  "followTitle": "Follow us for updates",
+  "followText": "Get the latest weekly topics, quiz alerts and guest announcements on our social media.",
+  "instagram": "https://www.instagram.com/bethel_youth_united/",
+  "youtube": "https://www.youtube.com/@BethelYouthUnited",
+  "facebook": "",
+  "recapTitle": "Friday Recap",
+  "recapText": "Missed last Friday? Read a short summary of what we shared."
+}
